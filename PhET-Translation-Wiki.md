@@ -1,0 +1,1 @@
+[How to do PhET Translation](https://docs.google.com/document/d/1HhKqMLRD4mM8AdAozYhwPwC2hSd5UHec4wZF7XOA4wQ/edit)
